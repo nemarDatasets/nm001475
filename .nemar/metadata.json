@@ -1,0 +1,86 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Geißler, Christoph": {},
+    "Domes, Gregor": {},
+    "Frings, Christian": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.23668/psycharchives.3133",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.neuropsychologia.2020.107570",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001475",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001475",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.23668/psycharchives.3134",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Trier University Research Priority Program"
+    }
+  ],
+  "title": "Datasets for: Shedding light on the frontal hemodynamics of spatial working memory using functional near-infrared spectroscopy",
+  "license": "CC-BY-SA-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "108 MB (21 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 participants performing a spatial n-back working memory task (1-back and 3-back blocks). Recordings were made over the middle frontal gyrus with an NIRx NIRSport system (8 sources, 8 detectors, 760 and 850 nm). They were converted from NIRS toolbox objects to BIDS-NIRS (SNIRF) with events and optode positions. The data accompany a study of frontal hemodynamics during spatial working memory.",
+  "methods_description": "Continuous-wave fNIRS was recorded with an NIRx NIRSport at 7.8125 Hz using 18 source-detector pairs at 760 and 850 nm over the middle frontal gyrus during a spatial n-back task with 1-back and 3-back blocks, rest, and fixation. Raw light-intensity data were written unchanged to SNIRF with stimulus events from the NIRS toolbox objects.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Memory, Short-Term",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
+    },
+    {
+      "term": "spatial working memory"
+    },
+    {
+      "term": "n-back task"
+    },
+    {
+      "term": "prefrontal cortex hemodynamics"
+    }
+  ],
+  "source_hash": "307cef2a89fb6f41e4e9c23a4d8d94c636018fbe30e01d29459be5370c7ed24d"
+}
