@@ -1,0 +1,43 @@
+{
+  "TaskName": "spatialnback",
+  "SamplingFrequency": 7.8125,
+  "NIRSChannelCount": 36,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 2314.88,
+  "RecordingType": "continuous",
+  "FactsProvenance": {
+    "wavelengths": {
+      "Value": [
+        760,
+        850
+      ],
+      "Confidence": "stated",
+      "Source": "release data: probe.link 'type' column of every nirs.core.Data object in 'n-Back Task Neuro Data.mat' (variable raw; inspection Job g3c-pa3133-insp3)",
+      "Quote": "link types ['760.0', '850.0'] in all 20 objects, 36 link rows (18 source-detector pairs x 2 wavelengths)"
+    },
+    "sampling_frequency": {
+      "Value": 7.8125,
+      "Confidence": "stated",
+      "Source": "release data: time vector of every nirs.core.Data object (inspection Job g3c-pa3133-insp3)",
+      "Quote": "time step 0.128000 s in all 20 objects (min = max = median), 1/0.128 = 7.8125 Hz"
+    },
+    "channel_kinds": {
+      "Value": "raw CW light intensity at 760 and 850 nm (SNIRF dataType 1), unit not stated",
+      "Confidence": "stated",
+      "Source": "release data (probe.link types are wavelengths; values 3.6e-5 to 1.71, all positive) and the authors' pipeline psycharchives.3134 'NIRS Toolbox Processing Pipeline for Neuro Data of n-Back Task'",
+      "Quote": "%Convert raw electrical data into optical density  j = nirs.modules.OpticalDensity(j); ... j = nirs.modules.BeerLambertLaw(j); %Create object with blood types  hb = j.run(raw);"
+    },
+    "layout": {
+      "Value": "8 sources, 8 detectors, 18 source-detector pairs (36 channels), middle frontal gyrus",
+      "Confidence": "stated",
+      "Source": "release data: probe.link of every object; PsychArchives record text (doi:10.23668/psycharchives.3133)",
+      "Quote": "Neuro Data contains task related functional hemodynamic data of the middle frontal gyrus recoded with near-infrared spectroscopy."
+    }
+  },
+  "Manufacturer": "NIRx",
+  "ManufacturersModelName": "NIRSport",
+  "NIRSPlacementScheme": "montage relative to the 10-10 system, with reference to AF3, AF4, AF7, AF8, F3, F4, over middle frontal gyrus (see README)",
+  "CapManufacturer": "NIRx",
+  "CapManufacturersModelName": "NIRScap"
+}

@@ -1,0 +1,5 @@
+{
+  "NIRSCoordinateSystem": "Other",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "Optode positions from probe.optodes of the NIRS-toolbox nirs.core.Data objects in the release file 'n-Back Task Neuro Data.mat' (table columns Name, X, Y, Z, Type, Units; Units 'mm'): 8 sources and 8 detectors, 3-D coordinates in millimetres, written as stored. All 20 objects of the file hold the same coordinates, so this is the montage layout of the probe, not per-participant digitised positions. The release does not name the coordinate frame (no optodes_registered), so the system is 'Other': the values are not stated to be head, MNI or 10-20 coordinates."
+}
