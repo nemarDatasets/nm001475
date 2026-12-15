@@ -1,11 +1,42 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Datasets for: Shedding light on the frontal hemodynamics of spatial working memory using functional near-infrared spectroscopy",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 20 participants performing a spatial n-back working memory task (1-back and 3-back blocks). Data were acquired over the middle frontal gyrus with an NIRx NIRSport system (8 sources, 8 detectors, 760 and 850 nm, 7.8125 Hz) and are provided in BIDS-NIRS (SNIRF) format with task events and optode positions. The dataset supports investigation of frontal hemodynamics during spatial working memory.",
+  "methods_description": "Continuous-wave fNIRS was recorded with an NIRx NIRSport device using 8 sources and 8 detectors forming 18 source-detector pairs at 760 and 850 nm, sampled at 7.8125 Hz, over the middle frontal gyrus. Participants performed a spatial n-back task with 1-back and 3-back blocks, rest and fixation periods. Original NIRS toolbox objects were converted to SNIRF without filtering or resampling.",
+  "license": "CC-BY-SA-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Geißler, Christoph": {},
     "Domes, Gregor": {},
     "Frings, Christian": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "functional near-infrared spectroscopy"
+    },
+    {
+      "term": "Memory, Short-Term",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
+    },
+    {
+      "term": "n-back task"
+    },
+    {
+      "term": "spatial working memory"
+    },
+    {
+      "term": "frontal cortex"
+    },
+    {
+      "term": "hemodynamics"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.23668/psycharchives.3133",
@@ -38,14 +69,11 @@
       "funder_name": "Trier University Research Priority Program"
     }
   ],
-  "title": "Datasets for: Shedding light on the frontal hemodynamics of spatial working memory using functional near-infrared spectroscopy",
-  "license": "CC-BY-SA-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "108 MB (21 files)"
   ],
@@ -54,33 +82,8 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 20 participants performing a spatial n-back working memory task (1-back and 3-back blocks). Recordings were made over the middle frontal gyrus with an NIRx NIRSport system (8 sources, 8 detectors, 760 and 850 nm). They were converted from NIRS toolbox objects to BIDS-NIRS (SNIRF) with events and optode positions. The data accompany a study of frontal hemodynamics during spatial working memory.",
-  "methods_description": "Continuous-wave fNIRS was recorded with an NIRx NIRSport at 7.8125 Hz using 18 source-detector pairs at 760 and 850 nm over the middle frontal gyrus during a spatial n-back task with 1-back and 3-back blocks, rest, and fixation. Raw light-intensity data were written unchanged to SNIRF with stimulus events from the NIRS toolbox objects.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Memory, Short-Term",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
-    },
-    {
-      "term": "spatial working memory"
-    },
-    {
-      "term": "n-back task"
-    },
-    {
-      "term": "prefrontal cortex hemodynamics"
-    }
-  ],
-  "source_hash": "307cef2a89fb6f41e4e9c23a4d8d94c636018fbe30e01d29459be5370c7ed24d"
+  "source_hash": "3a91ced47aa83a50f1c70df15e149638d1cb65da155e94ddc7c520e2ba50ee2c"
 }
