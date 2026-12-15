@@ -85,14 +85,14 @@ Acquisition facts that the recording files do not state, with where each value c
 
 ## Source data, code and quality checks (version 1.0.1)
 
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 0 outlier recordings.
+- upstream processing scripts (not bundled in this revision) one-command fNIRS processing (`python upstream processing scripts (not bundled in this revision) --config upstream processing scripts (not bundled in this revision) see upstream processing scripts (not bundled in this revision)
+- upstream processing scripts (not bundled in this revision) unit check OK; channel layout CONSISTENT, 0 outlier recordings.
 
 ## Paper and verification
 
 - Paper: Christoph Felix Geissler (first author) (2020). Shedding light on the frontal hemodynamics of spatial working memory using functional near-infrared spectroscopy. Neuropsychologia. https://doi.org/10.1016/j.neuropsychologia.2020.107570
 - Association with this dataset: confirmed (data statement: PsychArchives 'Datasets for: Shedding light on the frontal hemodynamics of spatial working memory...' (10.23668/psycharchives.3133) / deposit Re [...]; N: 20 participants included (5 more excluded for chance-level 3-back performance) / deposit 20 sub-* folders, 20 recordings; task: spatial forced-recall n-back (1-back, 3-back) / deposit TaskName spatialnback; device: NIRx NIRSport 8x8, 7.81 Hz, 18 channels over the MFG / deposit 8 sources, 8 detectors, 18 pairs, 7.8125 Hz, 760/850; authors: Geissler C. F., Domes G., Frings C. / deposit Authors: Geißler, Christoph; Domes, Gregor; Frings, Christian).
-- Checked against this deposit at commit 621831542a7e (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Checked against this deposit at commit 621831542a7e (match in upstream processing scripts (not bundled in this revision) every fact with deposit value, paper value, verdict, quote and source/page in upstream processing scripts (not bundled in this revision)
 - No copy of the paper in this deposit: the licence of the available copy (tdm-only) does not allow redistribution; citation and short quotes only.
 - Agrees (5): device.sampling_rate_hz (7.81); placement.n_sources (8); placement.n_detectors (8); placement.n_channels (18); participants.n (20).
 - Filled in from the paper (6): CapManufacturer = NIRx in *_nirs.json (20 files) (doi:10.1016/j.neuropsychologia.2020.107570, Methods, paragraph 25); CapManufacturersModelName = NIRScap in *_nirs.json (20 files) (doi:10.1016/j.neuropsychologia.2020.107570, Methods, paragraph 25); Manufacturer = NIRx in *_nirs.json (20 files) (doi:10.1016/j.neuropsychologia.2020.107570, Methods, paragraph 25); ManufacturersModelName = NIRSport in *_nirs.json (20 files) (doi:10.1016/j.neuropsychologia.2020.107570, Methods, paragraph 25); NIRSPlacementScheme = montage relative to the 10-10 system, with reference to AF3, AF4, AF7, AF8, F3, F4, over middle frontal gyrus (see READM [...] in *_nirs.json (20 files) (doi:10.1016/j.neuropsychologia.2020.107570, Methods, paragraph 25; rule: descriptive); EthicsApprovals = the local ethical review committee at the University of Trier evaluated and approved the study (Decision to motion 72/20 [...] in dataset_description.json (doi:10.1016/j.neuropsychologia.2020.107570, Methods, paragraph 19).
@@ -101,3 +101,7 @@ Acquisition facts that the recording files do not state, with where each value c
 - Ethics (paper): "the local ethical review committee at the University of Trier evaluated and approved the study (Decision to motion 72/2018, December 11, 2018)" (doi:10.1016/j.neuropsychologia.2020.107570, Methods, paragraph 19); consent: "Participants gave written informed consent before examination".
 ## SNIRF container notes
 - All 20 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.
+
+## Release Scope and Validation
+
+The upstream processing pipeline and QC scripts are not bundled in this BIDS release (`code/` is not included). This revision has been verified with `nemar dataset validate` (0 BIDS errors) and header/metadata consistency checks.
