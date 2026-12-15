@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Datasets for: Shedding light on the frontal hemodynamics of spatial working memory using functional near-infrared spectroscopy",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 20 participants performing a spatial n-back working memory task (1-back and 3-back blocks). Data were acquired over the middle frontal gyrus with an NIRx NIRSport system (8 sources, 8 detectors, 760 and 850 nm, 7.8125 Hz) and are provided in BIDS-NIRS (SNIRF) format with task events and optode positions. The dataset supports investigation of frontal hemodynamics during spatial working memory.",
-  "methods_description": "Continuous-wave fNIRS was recorded with an NIRx NIRSport device using 8 sources and 8 detectors forming 18 source-detector pairs at 760 and 850 nm, sampled at 7.8125 Hz, over the middle frontal gyrus. Participants performed a spatial n-back task with 1-back and 3-back blocks, rest and fixation periods. Original NIRS toolbox objects were converted to SNIRF without filtering or resampling.",
+  "description": "This dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy adults performing a spatial n-back working memory task (1-back and 3-back blocks). Recordings were made over the middle frontal gyrus with a NIRx NIRSport system at 760 and 850 nm. It is a BIDS-NIRS (SNIRF) conversion of the original PsychArchives release accompanying the Neuropsychologia paper on frontal hemodynamics of spatial working memory.",
+  "methods_description": "fNIRS data were acquired with a NIRx NIRSport system and NIRScap using 8 sources and 8 detectors (18 source-detector pairs, 36 channels at 760 and 850 nm) at 7.8125 Hz over the middle frontal gyrus, positioned relative to the 10-10 system. Participants performed a spatial n-back task with 1-back and 3-back blocks interleaved with rest. Raw light-intensity time series were converted to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,13 +28,12 @@
       "term": "n-back task"
     },
     {
+      "term": "Prefrontal Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
+    },
+    {
       "term": "spatial working memory"
-    },
-    {
-      "term": "frontal cortex"
-    },
-    {
-      "term": "hemodynamics"
     }
   ],
   "related_identifiers": [
@@ -85,5 +84,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "3a91ced47aa83a50f1c70df15e149638d1cb65da155e94ddc7c520e2ba50ee2c"
+  "source_hash": "29ebd4aaf6d0b11a18b25503655f5995caac4cc5d57272e9b12bc07247d9df43"
 }
