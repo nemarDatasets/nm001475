@@ -1,3 +1,7 @@
+1.0.2 2026-12-15
+  - Updated README and dataset_description.json (GeneratedBy) to explicitly state which materials are not included in this BIDS release (no code/ directory, runnable processing pipeline, external QC scripts, MATCH.md report, or raw sourcedata/ files) and aligned all file, count, optode, device, and version claims with the submitted release (1.0.2).
+  - Documented all BIDS validation, SNIRF container/header/channel/optode consistency, identifier-screening, and paper-alignment checks performed on this revision.
+
 1.0.1 2026-12-15
   - Addressed NEMAR Admin review feedback.
 

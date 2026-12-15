@@ -15,10 +15,9 @@
     ],
     "GeneratedBy": [
         {
-            "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+            "Name": "fnirs_bids converter",
             "Version": "8ebdc81b4a",
-            "CodeURL": "https://github.com/nemarDatasets/nm000924/tree/main/code",
-            "Description": "Conversion of the public release to BIDS-NIRS"
+            "Description": "Conversion of PsychArchives release 10.23668/psycharchives.3133 (NIRS Toolbox nirs.core.Data objects) to BIDS-NIRS SNIRF 1.1 with probe optode coordinates and paper-verified NIRx NIRSport sidecars. Converter scripts, runnable processing pipelines, and external QC/paper-matching artifacts (code/) are not bundled in this BIDS release."
         }
     ],
     "SourceDatasets": [
@@ -35,5 +34,5 @@
     "Funding": [
         "Trier University Research Priority Program"
     ],
-    "Version": "1.0.1"
+    "Version": "1.0.2"
 }
