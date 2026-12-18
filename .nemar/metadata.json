@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Datasets for: Shedding light on the frontal hemodynamics of spatial working memory using functional near-infrared spectroscopy",
-  "description": "This dataset contains continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 20 healthy adults performing a spatial n-back working memory task (1-back and 3-back blocks). Recordings were made over the middle frontal gyrus with a NIRx NIRSport system at 760 and 850 nm. It is a BIDS-NIRS (SNIRF) conversion of the original PsychArchives release accompanying the Neuropsychologia paper on frontal hemodynamics of spatial working memory.",
-  "methods_description": "fNIRS data were acquired with a NIRx NIRSport system and NIRScap using 8 sources and 8 detectors (18 source-detector pairs, 36 channels at 760 and 850 nm) at 7.8125 Hz over the middle frontal gyrus, positioned relative to the 10-10 system. Participants performed a spatial n-back task with 1-back and 3-back blocks interleaved with rest. Raw light-intensity time series were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "Continuous-wave fNIRS recordings from 20 healthy adults performing a spatial n-back working memory task (1-back and 3-back blocks) with a NIRx NIRSport system over frontal cortex. The dataset is a BIDS-NIRS (SNIRF 1.1) conversion of the original PsychArchives release. It includes raw light-intensity data at 760 and 850 nm, task events, channel and optode information. It supports investigation of frontal hemodynamics during spatial working memory.",
+  "methods_description": "fNIRS data were recorded with a NIRx NIRSport system (8 sources, 8 detectors, 36 channels at 760 and 850 nm, 7.8125 Hz) placed over the middle frontal gyrus relative to 10-10 positions. Participants completed a spatial n-back task with 1-back and 3-back blocks and rest periods, with stimulus and response events recorded.",
   "license": "CC-BY-SA-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,7 +33,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D017397"
     },
     {
-      "term": "spatial working memory"
+      "term": "hemodynamics"
     }
   ],
   "related_identifiers": [
@@ -84,5 +84,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "29ebd4aaf6d0b11a18b25503655f5995caac4cc5d57272e9b12bc07247d9df43"
+  "source_hash": "90e7be94fccdfd2896f385079b9803271bd70dd14adaa9078d3ef1b43b82d472"
 }
