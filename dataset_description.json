@@ -1,38 +1,39 @@
 {
-    "Name": "Datasets for: Shedding light on the frontal hemodynamics of spatial working memory using functional near-infrared spectroscopy",
-    "BIDSVersion": "1.10.0",
-    "DatasetType": "raw",
-    "License": "CC-BY-SA-4.0",
-    "Authors": [
-        "Geißler, Christoph",
-        "Domes, Gregor",
-        "Frings, Christian"
-    ],
-    "ReferencesAndLinks": [
-        "https://doi.org/10.23668/psycharchives.3133",
-        "https://www.psycharchives.org/handle/20.500.12034/2749",
-        "https://doi.org/10.1016/j.neuropsychologia.2020.107570"
-    ],
-    "GeneratedBy": [
-        {
-            "Name": "fnirs_bids converter",
-            "Version": "8ebdc81b4a",
-            "Description": "Conversion of PsychArchives release 10.23668/psycharchives.3133 (NIRS Toolbox nirs.core.Data objects) to BIDS-NIRS SNIRF 1.1 with probe optode coordinates and paper-verified NIRx NIRSport sidecars. Converter scripts, runnable processing pipelines, and external QC/paper-matching artifacts (code/) are not bundled in this BIDS release."
-        }
-    ],
-    "SourceDatasets": [
-        {
-            "URL": "https://www.psycharchives.org/handle/20.500.12034/2749",
-            "DOI": "10.23668/psycharchives.3133",
-            "Version": "1"
-        }
-    ],
-    "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.neuropsychologia.2020.107570).",
-    "EthicsApprovals": [
-        "the local ethical review committee at the University of Trier evaluated and approved the study (Decision to motion 72/2018, December 11, 2018)"
-    ],
-    "Funding": [
-        "Trier University Research Priority Program"
-    ],
-    "Version": "1.0.2"
+  "Name": "Datasets for: Shedding light on the frontal hemodynamics of spatial working memory using functional near-infrared spectroscopy",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-SA-4.0",
+  "Authors": [
+    "Geißler, Christoph",
+    "Domes, Gregor",
+    "Frings, Christian"
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.23668/psycharchives.3133",
+    "https://www.psycharchives.org/handle/20.500.12034/2749",
+    "https://doi.org/10.1016/j.neuropsychologia.2020.107570"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter",
+      "Version": "8ebdc81b4a",
+      "Description": "Conversion of PsychArchives release 10.23668/psycharchives.3133 (NIRS Toolbox nirs.core.Data objects) to BIDS-NIRS SNIRF 1.1 with probe optode coordinates and paper-verified NIRx NIRSport sidecars. Converter scripts, runnable processing pipelines, and external QC/paper-matching artifacts (code/) are not bundled in this BIDS release."
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://www.psycharchives.org/handle/20.500.12034/2749",
+      "DOI": "10.23668/psycharchives.3133",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.neuropsychologia.2020.107570).",
+  "EthicsApprovals": [
+    "the local ethical review committee at the University of Trier evaluated and approved the study (Decision to motion 72/2018, December 11, 2018)"
+  ],
+  "Funding": [
+    "Trier University Research Priority Program"
+  ],
+  "Version": "1.0.2",
+  "DatasetDOI": "10.82901/nemar.nm001475"
 }
